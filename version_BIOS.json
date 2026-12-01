@@ -1,5 +1,5 @@
 {
-  "version": "20260907",
+  "version": "20261120",
   "url": "https://liu.lge.com/SmartBIOS/GAP/BIOS.ZIP",
-  "changelog": "[v20260907 업데이트 내역]\n- 신규 141U40V 바이오스 온라인/오프라인 추가\n- RDPK3.03 업데이트 앱버전 4.24이상 지원"
+  "changelog": "[v20261120 업데이트 내역]\n- 16_17Z90TR BIOS 업데이트 (A3ZJ3390 → A3ZJ3400)\n  * 양산 이후 개발된 신규 배터리 추가\n- 16_17Z90U BIOS 업데이트 (P1ZK3140 → P1ZK3160)\n  * 운영 환경에서 메모리 관련 시스템 멈춤 문제를 완화하기 위해 Intel MRC Code 142 및 pCode 9.0.36.0 적용\n\n[v20261110 업데이트 내역]\n- 14_15Z95U BIOS 업데이트 (GP121 → GP123)\n  * 일본향 WiFi 6GHz support\n  * AMD : APCB Token solution 추가\n- 16_17Z90U BIOS 업데이트 (P1ZK3090 → P1ZK3140)\n  * SS LPDDR5X E-다이 메모리 지원\n  * Focaltech 터치 패드 지원\n- 16_17Z95U BIOS 업데이트 (G1ZK3330 → G1ZK3340)\n  * BIOS 온라인 업데이트(WUFU) 후 부팅이 되지 않고 black screen으로 멈추는 현상 개선\n\n[v20260907 업데이트 내역]\n- 신규 14U40V 바이오스 온라인/오프라인 추가\n- RDPK3.03 업데이트 앱버전 4.39이상 지원"
 }
